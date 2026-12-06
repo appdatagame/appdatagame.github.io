@@ -14,15 +14,15 @@
     </head>
 
     <body>
-        <p style="color: #070707;" id="secret3"></p>
+        <p style="color: #070707;" id="secret"></p>
 
         <script>
             async function getsecrets() {
-                const get = await fetch("/s1.txt")
-                var secrets = await get.text()
+                const get = await fetch("/secret1.txt");
+                var secrets = await get.text();
                 secrets = secrets.split("\n");
 
-                document.querySelector("#secret3").innerHTML = secrets[2];
+                document.querySelector("#secret").innerHTML = secrets[2];
                 console.log(secrets[1]);
                 document.title = secrets[0];
             }
