@@ -4,34 +4,26 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width" />
 
-        <title></title>
+        <title>1. TLEHI</title>
 
         <style>
             * {
                 background: black;
             }
-
-            #secret {
-                font-family: monospace;
-                font-size: 30px;
-                color: #070707;
+            
+            iframe {
+                border: none;
+                width: 100vw;
+                height: 100vh;
             }
         </style>
     </head>
 
     <body>
-        <p id="secret"></p>
+        <iframe src="/secret4.html"></iframe>
 
         <script>
-            async function getsecrets() {
-                const get = await fetch("/secret1.txt");
-                var secrets = await get.text();
-                secrets = secrets.split("\n");
-
-                document.querySelector("#secret").innerHTML = secrets[2];
-                console.log(secrets[1]);
-                document.title = secrets[0];
-            }
+            async function getsecrets() { console.log(await await fetch("/secret1.txt").text()) };
 
             document.addEventListener("DOMContentLoaded", getsecrets);
         </script>
