@@ -23,7 +23,7 @@
         <iframe src="/secret4.html"></iframe>
 
         <script>
-            async function getsecrets() { console.log(await await fetch("/secret1.txt").text()) };
+            async function getsecrets() { console.log(await await fetch("/secret1.txt").then(response => response.text())) };
 
             document.addEventListener("DOMContentLoaded", getsecrets);
         </script>
